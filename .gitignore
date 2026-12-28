@@ -1,0 +1,40 @@
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+credentials.*
+.databento/
+databento.key
+
+# Licensed market data, local replays and order receipts
+data/
+*_jobs/
+*.dbn
+*.zst
+*.zip
+*.partial
+*.parquet
+*.csv
+*.json.z
+*.job.json
+expiry.json
+
+# Local results
+output/
+results/
+reports/
+*.log
+*.cache
+
+# Development
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+node_modules/
+.DS_Store
+Thumbs.db
