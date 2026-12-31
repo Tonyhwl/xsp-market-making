@@ -2,7 +2,18 @@
 
 Single-session replay of same-day XSP options with integer MES futures hedges. Python 3.10+ with standard library dependencies only.
 
-## Run
+## Execution risk
+
+The [standalone research package](research/) uses Python 3.11+ and synthetic data. It compares the Sharpe ratio of average daily P&L with the distribution of Sharpe ratios across individual execution paths. Averaging fills across simulations can hide the risk faced by a single market maker.
+
+```sh
+cd research
+python -m xsp_research --csv examples/synthetic.csv --lag 1
+python -m unittest discover -s tests
+cd ..
+```
+
+## Run the session simulator
 
 From the project root, run the synthetic session and verify its ledger.
 
